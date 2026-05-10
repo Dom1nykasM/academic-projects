@@ -2,7 +2,7 @@
 
 Network design and configuration labs completed using Cisco Packet Tracer as part of Information Systems & Security studies at Vilniaus Kolegija.
 
-## Labs
+## Files
 
 | File | Description |
 |---|---|
